@@ -1,0 +1,362 @@
+{
+  "performances": 180,
+  "matches": 90,
+  "teams": 36,
+  "dates": [
+    "2026-09-08",
+    "2026-11-25"
+  ],
+  "k_sweep": {
+    "2": {
+      "sse": 2407.9311935817004,
+      "silhouette": 0.17877322299190385
+    },
+    "3": {
+      "sse": 2136.796850072321,
+      "silhouette": 0.13004168065633998
+    },
+    "4": {
+      "sse": 2036.20170376768,
+      "silhouette": 0.0912179262163815
+    },
+    "5": {
+      "sse": 1916.5103750658643,
+      "silhouette": 0.1037923240876757
+    },
+    "6": {
+      "sse": 1850.6994715507617,
+      "silhouette": 0.1061972790711673
+    },
+    "7": {
+      "sse": 1802.7478503622729,
+      "silhouette": 0.09205128209448057
+    }
+  },
+  "kmeans": {
+    "k": 4,
+    "sse": 2036.20170376768,
+    "iterations": 16,
+    "sse_log": [
+      2252.270527914993,
+      2143.9550373403854,
+      2121.4384789861037,
+      2104.3940802428415,
+      2091.0706875462474,
+      2076.5884047868644,
+      2072.667461742638,
+      2064.7732719871956,
+      2061.0654439905165,
+      2053.824223647449,
+      2043.4505569459902,
+      2040.745663088881,
+      2038.5310154433146,
+      2036.8517916531782,
+      2036.20170376768,
+      2036.20170376768
+    ],
+    "clusters": {
+      "Low block": {
+        "n": 45,
+        "centroid_z": {
+          "possession": -0.98,
+          "shots": -0.62,
+          "on_target": -0.6,
+          "passes": -0.84,
+          "pass_pct": -0.69,
+          "crosses": -0.56,
+          "long_balls": 0.37,
+          "tackles": 0.01,
+          "interceptions": 0.03,
+          "clearances": 0.61,
+          "fouls": -0.17,
+          "corners": -0.46,
+          "saves": 1.12,
+          "goals": -0.45,
+          "conceded": 0.78,
+          "shots_against": 1.27,
+          "on_target_against": 1.25
+        },
+        "examples": [
+          "Sabah FK v Borussia Dortmund (1-2)",
+          "Slovan Bratislava v LASK Linz (0-4)",
+          "Napoli v FC Porto (1-4)"
+        ]
+      },
+      "Siege": {
+        "n": 34,
+        "centroid_z": {
+          "possession": 1.04,
+          "shots": 1.45,
+          "on_target": 1.38,
+          "passes": 0.92,
+          "pass_pct": 0.52,
+          "crosses": 0.61,
+          "long_balls": -0.54,
+          "tackles": -0.41,
+          "interceptions": -0.15,
+          "clearances": -0.61,
+          "fouls": -0.65,
+          "corners": 1.04,
+          "saves": -0.33,
+          "goals": 1.19,
+          "conceded": -0.22,
+          "shots_against": -0.54,
+          "on_target_against": -0.38
+        },
+        "examples": [
+          "FC Porto v Napoli (4-1)",
+          "Barcelona v Galatasaray (4-1)",
+          "Manchester City v AEK Athens (5-1)"
+        ]
+      },
+      "Control": {
+        "n": 36,
+        "centroid_z": {
+          "possession": 0.75,
+          "shots": 0.13,
+          "on_target": 0.04,
+          "passes": 0.83,
+          "pass_pct": 0.77,
+          "crosses": 0.52,
+          "long_balls": -0.24,
+          "tackles": -0.38,
+          "interceptions": 0.08,
+          "clearances": -0.43,
+          "fouls": -0.09,
+          "corners": 0.27,
+          "saves": -0.5,
+          "goals": -0.14,
+          "conceded": -0.47,
+          "shots_against": -0.64,
+          "on_target_against": -0.61
+        },
+        "examples": [
+          "Real Betis v FC Porto (3-2)",
+          "Arsenal v Bayern Munich (2-2)",
+          "RB Leipzig v Lens (3-1)"
+        ]
+      },
+      "Even contest": {
+        "n": 65,
+        "centroid_z": {
+          "possession": -0.28,
+          "shots": -0.4,
+          "on_target": -0.33,
+          "passes": -0.36,
+          "pass_pct": -0.22,
+          "crosses": -0.22,
+          "long_balls": 0.16,
+          "tackles": 0.42,
+          "interceptions": 0.01,
+          "clearances": 0.13,
+          "fouls": 0.51,
+          "corners": -0.38,
+          "saves": -0.32,
+          "goals": -0.24,
+          "conceded": -0.16,
+          "shots_against": -0.24,
+          "on_target_against": -0.33
+        },
+        "examples": [
+          "Atl\u00e9tico Madrid v Liverpool (1-2)",
+          "Slavia Prague v Fenerbahce (2-2)",
+          "Manchester United v Sporting CP (2-2)"
+        ]
+      }
+    }
+  },
+  "agreement_with_kmeans_ari": {
+    "PAM (k-medoids)": 0.3345047269661028,
+    "CURE": -0.00030353991056876706,
+    "BIRCH": 0.3390061137324338,
+    "ROCK (on 10 binary tags)": -0.0019208025073959116
+  },
+  "pam_medoids": [
+    "Real Betis v FC Porto (3-2)",
+    "Sabah FK v Borussia Dortmund (1-2)",
+    "Atl\u00e9tico Madrid v Liverpool (1-2)",
+    "Manchester United v Sabah FK (4-0)"
+  ],
+  "dbscan": {
+    "eps": 4.231303270979213,
+    "min_samples": 5,
+    "clusters": 1,
+    "noise": 1
+  },
+  "outliers": [
+    {
+      "performance": "Villarreal v Slavia Prague (1-0)",
+      "date": "2026-11-25",
+      "votes": 6,
+      "of": 6,
+      "cluster": "Even contest",
+      "why": {
+        "clearances": 4.1,
+        "interceptions": -1.9,
+        "corners": -1.7
+      }
+    },
+    {
+      "performance": "Lens v Como (1-9)",
+      "date": "2026-11-04",
+      "votes": 5,
+      "of": 6,
+      "cluster": "Low block",
+      "why": {
+        "conceded": 4.6,
+        "on_target_against": 2.3,
+        "crosses": 1.1
+      }
+    },
+    {
+      "performance": "Slavia Prague v Villarreal (0-1)",
+      "date": "2026-11-25",
+      "votes": 5,
+      "of": 6,
+      "cluster": "Control",
+      "why": {
+        "crosses": 3.8,
+        "corners": 2.9,
+        "on_target": -1.5
+      }
+    },
+    {
+      "performance": "Borussia Dortmund v Arsenal (1-1)",
+      "date": "2026-11-24",
+      "votes": 4,
+      "of": 6,
+      "cluster": "Low block",
+      "why": {
+        "clearances": 4.0,
+        "shots_against": 2.6,
+        "passes": -1.3
+      }
+    },
+    {
+      "performance": "Como v Lens (9-1)",
+      "date": "2026-11-04",
+      "votes": 3,
+      "of": 6,
+      "cluster": "Siege",
+      "why": {
+        "goals": 4.6,
+        "on_target": 2.3,
+        "long_balls": -1.9
+      }
+    },
+    {
+      "performance": "PSV Eindhoven v RB Leipzig (0-1)",
+      "date": "2026-10-13",
+      "votes": 3,
+      "of": 6,
+      "cluster": "Low block",
+      "why": {
+        "corners": 2.9,
+        "long_balls": 1.5,
+        "clearances": 1.5
+      }
+    },
+    {
+      "performance": "Paris Saint-Germain v Barcelona (4-2)",
+      "date": "2026-10-20",
+      "votes": 3,
+      "of": 6,
+      "cluster": "Siege",
+      "why": {
+        "on_target": 3.0,
+        "goals": 1.4,
+        "interceptions": 1.3
+      }
+    },
+    {
+      "performance": "Internazionale v Club Brugge (3-4)",
+      "date": "2026-10-13",
+      "votes": 3,
+      "of": 6,
+      "cluster": "Siege",
+      "why": {
+        "shots": 2.6,
+        "on_target": 2.3,
+        "tackles": -1.9
+      }
+    }
+  ],
+  "method_overlap": {
+    "z-score (max |z|)": 9,
+    "IQR fences (features outside)": 36,
+    "Mahalanobis": 9,
+    "5-NN distance": 9,
+    "LOF": 9
+  },
+  "arsenal_real": {
+    "Arsenal": {
+      "styles": {
+        "Siege": 2,
+        "Control": 2,
+        "Even contest": 1
+      },
+      "mean_possession": 57.9,
+      "mean_shots": 19.6,
+      "goals": 9,
+      "conceded": 4
+    },
+    "Real Madrid": {
+      "styles": {
+        "Siege": 4,
+        "Low block": 1
+      },
+      "mean_possession": 55.4,
+      "mean_shots": 19.6,
+      "goals": 18,
+      "conceded": 8
+    }
+  },
+  "exam": {
+    "points": [
+      {
+        "label": "AS Roma v Fenerbahce (1-1)",
+        "possession": 58.3,
+        "shots": 8.0
+      },
+      {
+        "label": "Aston Villa v Club Brugge (3-2)",
+        "possession": 35.9,
+        "shots": 21.0
+      },
+      {
+        "label": "Manchester City v AEK Athens (5-1)",
+        "possession": 63.6,
+        "shots": 17.0
+      },
+      {
+        "label": "Fenerbahce v Shakhtar Donetsk (1-0)",
+        "possession": 45.8,
+        "shots": 13.0
+      },
+      {
+        "label": "RB Leipzig v Lens (3-1)",
+        "possession": 58.6,
+        "shots": 16.0
+      },
+      {
+        "label": "FC Porto v Napoli (4-1)",
+        "possession": 51.6,
+        "shots": 19.0
+      }
+    ],
+    "final_centroids": [
+      [
+        58.02,
+        15.0
+      ],
+      [
+        40.85,
+        17.0
+      ]
+    ],
+    "sse_by_iteration": [
+      223.77249999999995,
+      223.77249999999995
+    ]
+  }
+}
